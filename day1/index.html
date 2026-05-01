@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 01 Form</title>
+  </head>
+  <body>
+    <form method="post" action="done.php">
+      <label for="first_name">First Name:</label>
+      <input type="text" id="first_name" name="first_name" />
+      <br /><br />
+
+      <label for="last_name">Last Name:</label>
+      <input type="text" id="last_name" name="last_name" />
+      <br /><br />
+
+      <label for="address">Address:</label>
+      <textarea name="address" id="address"></textarea>
+      <br /><br />
+
+      <label for="country">Country:</label>
+      <select name="country" id="country">
+        <option value="us">United States</option>
+        <option value="ca">Canada</option>
+        <option value="uk">United Kingdom</option>
+      </select>
+      <br /><br />
+
+      <label>Gender:</label>
+      <input type="radio" name="gender" id="gender_male" value="male" />
+      <label for="gender_male">Male</label>
+      <input type="radio" name="gender" id="gender_female" value="female" />
+      <label for="gender_female">Female</label>
+      <br /><br />
+
+      <label>Skills:</label><br />
+      <input type="checkbox" name="skills[]" id="skill_php" value="PHP" />
+      <label for="skill_php">PHP</label>
+      <input type="checkbox" name="skills[]" id="skill_js" value="JavaScript" />
+      <label for="skill_js">JavaScript</label>
+      <input type="checkbox" name="skills[]" id="skill_python" value="Python" />
+      <label for="skill_python">Python</label>
+      <br /><br />
+
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" />
+      <br /><br />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" />
+      <br /><br />
+
+      <label for="department">Department:</label>
+      <input type="text" id="department" name="department" placeholder="OpenSource" />
+      <br /><br />
+
+      <label>abcdef</label><br />
+      <input type="text" name="confirm" id="confirm" />
+      <label for="confirm">please enter the code above to submit:</label>
+      <br /><br />
+
+      <button type="submit" id="submit" disabled>Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+
+    <script>
+      const confirmInput = document.getElementById("confirm");
+      const button = document.getElementById("submit");
+      const code = "abcdef";
+
+      confirmInput.addEventListener("input", function () {
+        if (confirmInput.value === code) {
+          button.disabled = false;
+        } else {
+          button.disabled = true;
+        }
+      });
+    </script>
+  </body>
+</html>
