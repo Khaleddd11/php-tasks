@@ -7,6 +7,8 @@ $last_name = htmlspecialchars($_POST['last_name'] ?? '');
 $address = htmlspecialchars($_POST['address'] ?? '');
 $department = htmlspecialchars($_POST['department'] ?? '');
 
+var_dump($_POST);
+
 
 echo "Thanks " . $prefix . " " . $first_name . " " . $last_name . "<br><br>";
 
